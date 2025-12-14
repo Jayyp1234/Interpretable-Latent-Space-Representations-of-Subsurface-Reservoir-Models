@@ -1,0 +1,56 @@
+# Data files (usually too large for git)
+05_Data/raw/*
+05_Data/processed/*
+!05_Data/raw/.gitkeep
+!05_Data/processed/.gitkeep
+
+# Experiment outputs
+07_Experiments/runs/*
+07_Experiments/logs/*
+!07_Experiments/runs/.gitkeep
+!07_Experiments/logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (often large)
+*.pkl
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.model
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
